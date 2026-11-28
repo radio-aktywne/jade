@@ -1,0 +1,16 @@
+# Changes here will be overwritten by Copier; NEVER EDIT MANUALLY
+_commit: 0.10.0
+_src_path: gh:radio-aktywne/template-database-rustfs
+accountname: radio-aktywne
+databasename: jade
+description: Website content media database 📝
+docs: true
+docsurl: https://radio-aktywne.github.io/jade
+envprefix: JADE
+imagename: databases/jade
+port: 40010
+registry: true
+releases: true
+reponame: jade
+repourl: https://github.com/radio-aktywne/jade
+webport: 40011
