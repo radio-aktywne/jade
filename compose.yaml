@@ -1,0 +1,21 @@
+services:
+  jade:
+    build:
+      context: ./
+      network: host
+    environment:
+      - "JADE__CREDENTIALS__ADMIN__PASSWORD=${JADE__CREDENTIALS__ADMIN__PASSWORD:-password}"
+      - "JADE__CREDENTIALS__ADMIN__USER=${JADE__CREDENTIALS__ADMIN__USER:-admin}"
+      - "JADE__CREDENTIALS__READONLY__PASSWORD=${JADE__CREDENTIALS__READONLY__PASSWORD:-password}"
+      - "JADE__CREDENTIALS__READONLY__USER=${JADE__CREDENTIALS__READONLY__USER:-readonly}"
+      - "JADE__CREDENTIALS__READWRITE__PASSWORD=${JADE__CREDENTIALS__READWRITE__PASSWORD:-password}"
+      - "JADE__CREDENTIALS__READWRITE__USER=${JADE__CREDENTIALS__READWRITE__USER:-readwrite}"
+      - "JADE__SERVER__HOST=${JADE__SERVER__HOST:-0.0.0.0}"
+      - "JADE__SERVER__PORTS__S3=${JADE__SERVER__PORTS__S3:-40010}"
+      - "JADE__SERVER__PORTS__WEB=${JADE__SERVER__PORTS__WEB:-40011}"
+    network_mode: host
+    volumes:
+      - data:/database/data/
+
+volumes:
+  data: {}
